@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,498 · **Forks**: 1,015 · **Open issues**: 1,663 · **Contributors**: 249
+- **Stars**: 22,503 · **Forks**: 1,016 · **Open issues**: 1,663 · **Contributors**: 249
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 89 | 39 | 21 | 32 | 104 |
-| last60d | 2026-09-29 | 4 | 178 | 42 | 52 | 47 | 207 |
-| 90d | 2026-08-30 | 5 | 228 | 47 | 67 | 57 | 264 |
-| last180d | 2026-06-01 | 11 | 473 | 57 | 127 | 83 | 534 |
-| 360d | 2025-12-03 | 21 | 808 | 78 | 261 | 128 | 902 |
-| last720d | 2024-12-08 | 44 | 1637 | 86 | 555 | 237 | 3515 |
+| 30d | 2026-10-30 | 2 | 85 | 39 | 20 | 31 | 104 |
+| last60d | 2026-09-30 | 4 | 177 | 42 | 49 | 47 | 207 |
+| 90d | 2026-08-31 | 5 | 227 | 47 | 67 | 56 | 264 |
+| last180d | 2026-06-02 | 10 | 473 | 55 | 127 | 81 | 534 |
+| 360d | 2025-12-04 | 21 | 806 | 78 | 258 | 128 | 902 |
+| last720d | 2024-12-09 | 44 | 1636 | 86 | 555 | 237 | 3506 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:01:28Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:26:18Z._
