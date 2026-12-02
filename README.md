@@ -31,7 +31,7 @@ Overall score: **8.9 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Vulnerabilities** (0/10) — 10 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 28 existing vulnerabilities detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.0` (2026-11-06)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,533 · **Forks**: 1,018 · **Open issues**: 1,665 · **Contributors**: 249
+- **Stars**: 22,546 · **Forks**: 1,019 · **Open issues**: 1,668 · **Contributors**: 249
 
 ## Totals (cumulative)
 
-- **Releases**: 106 · **Merged PRs**: 3163 · **Open PRs**: 92 · **Closed issues**: 1207 · **Open issues**: 458 · **Commits**: 7117
+- **Releases**: 106 · **Merged PRs**: 3166 · **Open PRs**: 95 · **Closed issues**: 1208 · **Open issues**: 460 · **Commits**: 7123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 88 | 41 | 17 | 32 | 77 |
-| last60d | 2026-10-02 | 4 | 172 | 44 | 48 | 49 | 194 |
-| 90d | 2026-09-02 | 4 | 226 | 49 | 65 | 57 | 254 |
-| last180d | 2026-06-04 | 10 | 475 | 57 | 127 | 83 | 528 |
-| 360d | 2025-12-06 | 21 | 810 | 80 | 258 | 130 | 897 |
-| last720d | 2024-12-11 | 44 | 1631 | 88 | 553 | 237 | 3504 |
+| 30d | 2026-11-02 | 1 | 88 | 43 | 18 | 32 | 80 |
+| last60d | 2026-10-03 | 4 | 173 | 46 | 49 | 51 | 197 |
+| 90d | 2026-09-03 | 4 | 229 | 52 | 64 | 59 | 257 |
+| last180d | 2026-06-05 | 10 | 477 | 60 | 127 | 84 | 531 |
+| 360d | 2025-12-07 | 21 | 813 | 83 | 259 | 131 | 900 |
+| last720d | 2024-12-12 | 44 | 1631 | 91 | 554 | 239 | 3501 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:32:28Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:05:20Z._

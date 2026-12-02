@@ -31,7 +31,7 @@ x install lima
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Vulnerabilities** (0/10) — 10 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 28 existing vulnerabilities detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
@@ -43,27 +43,27 @@ x install lima
 ## 发布
 
 - **最新版本**: `v2.3.0` (2026-11-06)
-- **最近提交**: 2026-12-01
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 22,533 · **Fork**: 1,018 · **开放 issue**: 1,665 · **贡献者**: 249
+- **Star**: 22,546 · **Fork**: 1,019 · **开放 issue**: 1,668 · **贡献者**: 249
 
 ## 累计统计
 
-- **发布数**: 106 · **已合并 PR**: 3163 · **开放 PR**: 92 · **已关闭 issue**: 1207 · **开放 issue**: 458 · **提交数**: 7117
+- **发布数**: 106 · **已合并 PR**: 3166 · **开放 PR**: 95 · **已关闭 issue**: 1208 · **开放 issue**: 460 · **提交数**: 7123
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 88 | 41 | 17 | 32 | 77 |
-| last60d | 2026-10-02 | 4 | 172 | 44 | 48 | 49 | 194 |
-| 90d | 2026-09-02 | 4 | 226 | 49 | 65 | 57 | 254 |
-| last180d | 2026-06-04 | 10 | 475 | 57 | 127 | 83 | 528 |
-| 360d | 2025-12-06 | 21 | 810 | 80 | 258 | 130 | 897 |
-| last720d | 2024-12-11 | 44 | 1631 | 88 | 553 | 237 | 3504 |
+| 30d | 2026-11-02 | 1 | 88 | 43 | 18 | 32 | 80 |
+| last60d | 2026-10-03 | 4 | 173 | 46 | 49 | 51 | 197 |
+| 90d | 2026-09-03 | 4 | 229 | 52 | 64 | 59 | 257 |
+| last180d | 2026-06-05 | 10 | 477 | 60 | 127 | 84 | 531 |
+| 360d | 2025-12-07 | 21 | 813 | 83 | 259 | 131 | 900 |
+| last720d | 2024-12-12 | 44 | 1631 | 91 | 554 | 239 | 3501 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ lima 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:32:29Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:05:22Z._
