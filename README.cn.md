@@ -14,12 +14,12 @@ x install lima
 
 ## 代码洞察
 
-合计: **74,597** 行代码（覆盖前 5 种语言、共 **689** 个文件）。
+合计: **74,608** 行代码（覆盖前 5 种语言、共 **689** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 60,991 | 6,474 | 8,247 | 484 |
-| Sh | 6,797 | 1,663 | 977 | 72 |
+| Sh | 6,808 | 1,663 | 977 | 72 |
 | Yaml | 2,302 | 1,233 | 439 | 119 |
 | Json | 2,013 | 0 | 0 | 5 |
 | Svg | 655 | 2 | 1 | 9 |
@@ -31,8 +31,8 @@ x install lima
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 - **Vulnerabilities** (0/10) — 30 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install lima
 ## 发布
 
 - **最新版本**: `v2.3.0` (2026-11-06)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 22,570 · **Fork**: 1,026 · **开放 issue**: 1,672 · **贡献者**: 249
+- **Star**: 22,573 · **Fork**: 1,031 · **开放 issue**: 1,673 · **贡献者**: 250
 
 ## 累计统计
 
-- **发布数**: 106 · **已合并 PR**: 3171 · **开放 PR**: 100 · **已关闭 issue**: 1210 · **开放 issue**: 462 · **提交数**: 7133
+- **发布数**: 106 · **已合并 PR**: 3173 · **开放 PR**: 102 · **已关闭 issue**: 1211 · **开放 issue**: 462 · **提交数**: 7137
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 73 | 47 | 18 | 32 | 85 |
-| last60d | 2026-10-06 | 2 | 170 | 51 | 49 | 52 | 202 |
-| 90d | 2026-09-06 | 4 | 229 | 57 | 66 | 61 | 262 |
-| last180d | 2026-06-08 | 10 | 476 | 65 | 125 | 85 | 536 |
-| 360d | 2025-12-10 | 21 | 811 | 88 | 258 | 132 | 905 |
-| last720d | 2024-12-15 | 44 | 1632 | 96 | 555 | 240 | 3499 |
+| 30d | 2026-11-06 | 1 | 73 | 48 | 17 | 32 | 87 |
+| last60d | 2026-10-07 | 2 | 170 | 52 | 48 | 52 | 204 |
+| 90d | 2026-09-07 | 4 | 223 | 59 | 65 | 62 | 264 |
+| last180d | 2026-06-09 | 10 | 475 | 67 | 125 | 86 | 538 |
+| 360d | 2025-12-11 | 21 | 812 | 90 | 258 | 132 | 907 |
+| last720d | 2024-12-16 | 44 | 1633 | 98 | 555 | 241 | 3503 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ lima 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T07:42:52Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:29:02Z._
