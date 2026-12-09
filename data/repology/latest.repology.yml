@@ -1,3 +1,17 @@
+- repo: homebrew
+  srcname: lima
+  visiblename: lima
+  version: 2.3.1
+  origversion: null
+  status: newest
+  summary: Linux virtual machines
+- repo: homebrew
+  srcname: lima
+  visiblename: lima
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Linux virtual machines
 - repo: alpine_edge
   subrepo: testing
   srcname: lima
@@ -96,8 +110,8 @@
   srcname: lima
   binname: lima
   visiblename: lima
-  version: 2.3.0
-  origversion: 2.3.0-1
+  version: 2.3.1
+  origversion: 2.3.1-1
   status: newest
   summary: Linux virtual machines, typically on macOS, for running containerd.
   maintainers:
@@ -108,33 +122,19 @@
   srcname: lima-bin
   binname: lima-bin
   visiblename: lima-bin
-  version: 2.3.0
-  origversion: 2.3.0-2
+  version: 2.3.1
+  origversion: 2.3.1-2
   status: newest
   summary: Linux virtual machines, typically on macOS, for running containerd.
   maintainers:
     - seniordevops@aur
   licenses:
     - MIT
-- repo: homebrew
-  srcname: lima
-  visiblename: lima
-  version: 2.3.0
-  origversion: null
-  status: newest
-  summary: Linux virtual machines
-- repo: homebrew
-  srcname: lima
-  visiblename: lima
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Linux virtual machines
 - repo: macports
   srcname: sysutils/lima
   binname: lima
   visiblename: lima
-  version: 2.3.0
+  version: 2.3.1
   origversion: null
   status: newest
   summary: Linux virtual machines
@@ -233,12 +233,23 @@
     - vo@anhduy.io
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: lima
+  visiblename: lima
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: Linux virtual machines with automatic file sharing and port forwarding
+  maintainers:
+    - vo@anhduy.io
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: lima
   visiblename: lima
   version: 2.3.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Linux virtual machines with automatic file sharing and port forwarding
   maintainers:
     - vo@anhduy.io
@@ -300,7 +311,7 @@
   subrepo: main
   binname: lima
   visiblename: lima
-  version: 2.3.0
+  version: 2.3.1
   origversion: null
   status: newest
   licenses:
@@ -320,7 +331,7 @@
   visiblename: lima
   version: 2.3.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Linux virtual machines, with a focus on running containers
   maintainers:
     - rene@exactco.de
