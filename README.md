@@ -19,7 +19,7 @@ Total: **75,727** lines of code across **697** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 62,079 | 6,630 | 8,428 | 491 |
-| Sh | 6,808 | 1,663 | 977 | 72 |
+| Sh | 6,808 | 1,664 | 977 | 72 |
 | Yaml | 2,333 | 1,235 | 441 | 120 |
 | Json | 2,013 | 0 | 0 | 5 |
 | Svg | 655 | 2 | 1 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,607 · **Forks**: 1,041 · **Open issues**: 1,683 · **Contributors**: 254
+- **Stars**: 22,617 · **Forks**: 1,043 · **Open issues**: 1,686 · **Contributors**: 254
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3189 · **Open PRs**: 108 · **Closed issues**: 1218 · **Open issues**: 465 · **Commits**: 7170
+- **Releases**: 107 · **Merged PRs**: 3194 · **Open PRs**: 113 · **Closed issues**: 1220 · **Open issues**: 466 · **Commits**: 7179
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 83 | 50 | 16 | 37 | 80 |
-| last60d | 2026-10-10 | 3 | 181 | 58 | 48 | 57 | 207 |
-| 90d | 2026-09-10 | 5 | 235 | 65 | 68 | 68 | 270 |
-| last180d | 2026-06-12 | 11 | 486 | 72 | 130 | 91 | 536 |
-| 360d | 2025-12-14 | 22 | 823 | 95 | 264 | 136 | 910 |
-| last720d | 2024-12-19 | 45 | 1644 | 104 | 559 | 243 | 3524 |
+| 30d | 2026-11-10 | 1 | 80 | 52 | 14 | 40 | 84 |
+| last60d | 2026-10-11 | 3 | 184 | 63 | 47 | 59 | 212 |
+| 90d | 2026-09-11 | 5 | 240 | 70 | 69 | 69 | 275 |
+| last180d | 2026-06-13 | 11 | 488 | 77 | 129 | 93 | 541 |
+| 360d | 2025-12-15 | 22 | 822 | 100 | 265 | 138 | 915 |
+| last720d | 2024-12-20 | 45 | 1646 | 109 | 559 | 245 | 3530 |
 
 ## Release assets
 
@@ -87,17 +87,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc) | 699 B | `other` |
 
-## Distribution status
-
-Reported by **29** distros on [repology.org](https://repology.org/project/lima). **5** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.3.1` | ✅ latest |
-| Nix unstable | `2.3.0` | ⚠️ outdated |
-| Alpine edge | `2.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lima` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:26:21Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:15:19Z._
