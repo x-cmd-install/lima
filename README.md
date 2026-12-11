@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,617 · **Forks**: 1,043 · **Open issues**: 1,686 · **Contributors**: 254
+- **Stars**: 22,627 · **Forks**: 1,044 · **Open issues**: 1,687 · **Contributors**: 254
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3194 · **Open PRs**: 113 · **Closed issues**: 1220 · **Open issues**: 466 · **Commits**: 7179
+- **Releases**: 107 · **Merged PRs**: 3195 · **Open PRs**: 116 · **Closed issues**: 1222 · **Open issues**: 465 · **Commits**: 7181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 80 | 52 | 14 | 40 | 84 |
-| last60d | 2026-10-11 | 3 | 184 | 63 | 47 | 59 | 212 |
-| 90d | 2026-09-11 | 5 | 240 | 70 | 69 | 69 | 275 |
-| last180d | 2026-06-13 | 11 | 488 | 77 | 129 | 93 | 541 |
-| 360d | 2025-12-15 | 22 | 822 | 100 | 265 | 138 | 915 |
-| last720d | 2024-12-20 | 45 | 1646 | 109 | 559 | 245 | 3530 |
+| 30d | 2026-11-11 | 1 | 81 | 55 | 13 | 41 | 85 |
+| last60d | 2026-10-12 | 3 | 182 | 67 | 44 | 60 | 213 |
+| 90d | 2026-09-12 | 5 | 241 | 73 | 69 | 70 | 276 |
+| last180d | 2026-06-14 | 11 | 487 | 81 | 131 | 92 | 542 |
+| 360d | 2025-12-16 | 22 | 822 | 104 | 267 | 137 | 916 |
+| last720d | 2024-12-21 | 45 | 1647 | 112 | 561 | 244 | 3526 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:15:19Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:20:40Z._
