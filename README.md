@@ -14,12 +14,12 @@ x install lima
 
 ## Code insight
 
-Total: **76,471** lines of code across **700** files in the top 5 languages.
+Total: **78,035** lines of code across **707** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 62,796 | 6,680 | 8,520 | 493 |
-| Sh | 6,835 | 1,685 | 985 | 73 |
+| Go | 64,358 | 6,781 | 8,712 | 500 |
+| Sh | 6,837 | 1,685 | 985 | 73 |
 | Yaml | 2,333 | 1,235 | 441 | 120 |
 | Json | 2,013 | 0 | 0 | 5 |
 | Svg | 655 | 2 | 1 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,646 · **Forks**: 1,047 · **Open issues**: 1,688 · **Contributors**: 255
+- **Stars**: 22,655 · **Forks**: 1,047 · **Open issues**: 1,688 · **Contributors**: 258
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3200 · **Open PRs**: 115 · **Closed issues**: 1225 · **Open issues**: 463 · **Commits**: 7191
+- **Releases**: 107 · **Merged PRs**: 3205 · **Open PRs**: 110 · **Closed issues**: 1228 · **Open issues**: 460 · **Commits**: 7201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 78 | 53 | 14 | 39 | 70 |
-| last60d | 2026-10-14 | 3 | 177 | 66 | 46 | 57 | 186 |
-| 90d | 2026-09-14 | 5 | 244 | 72 | 70 | 69 | 263 |
-| last180d | 2026-06-16 | 11 | 487 | 80 | 131 | 90 | 530 |
-| 360d | 2025-12-18 | 22 | 822 | 102 | 266 | 136 | 909 |
-| last720d | 2024-12-23 | 45 | 1649 | 111 | 564 | 242 | 3532 |
+| 30d | 2026-11-14 | 1 | 82 | 48 | 16 | 35 | 75 |
+| last60d | 2026-10-15 | 3 | 178 | 61 | 45 | 53 | 191 |
+| 90d | 2026-09-15 | 5 | 247 | 67 | 73 | 65 | 268 |
+| last180d | 2026-06-17 | 11 | 490 | 75 | 133 | 87 | 535 |
+| 360d | 2025-12-19 | 22 | 825 | 95 | 268 | 133 | 914 |
+| last720d | 2024-12-24 | 45 | 1649 | 106 | 564 | 238 | 3537 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:29:38Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:08:31Z._
