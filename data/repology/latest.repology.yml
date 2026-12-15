@@ -1,17 +1,25 @@
-- repo: homebrew
+- repo: nix_stable_24_05
+  srcname: lima-bin
+  visiblename: lima
+  version: 0.21.0
+  origversion: null
+  status: outdated
+  summary: Linux virtual machines (on macOS, in most cases)
+  maintainers:
+    - tgagnaux@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
   srcname: lima
   visiblename: lima
-  version: 2.3.1
+  version: 1.0.1
   origversion: null
-  status: newest
-  summary: Linux virtual machines
-- repo: homebrew
-  srcname: lima
-  visiblename: lima
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Linux virtual machines
+  status: outdated
+  summary: Linux virtual machines (on macOS, in most cases)
+  maintainers:
+    - vo@anhduy.io
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: lima
@@ -130,6 +138,20 @@
     - seniordevops@aur
   licenses:
     - MIT
+- repo: homebrew
+  srcname: lima
+  visiblename: lima
+  version: 2.3.1
+  origversion: null
+  status: newest
+  summary: Linux virtual machines
+- repo: homebrew
+  srcname: lima
+  visiblename: lima
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Linux virtual machines
 - repo: macports
   srcname: sysutils/lima
   binname: lima
@@ -149,28 +171,6 @@
   srcname: lima
   visiblename: lima
   version: 0.21.0
-  origversion: null
-  status: outdated
-  summary: Linux virtual machines (on macOS, in most cases)
-  maintainers:
-    - vo@anhduy.io
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: lima-bin
-  visiblename: lima
-  version: 0.21.0
-  origversion: null
-  status: outdated
-  summary: Linux virtual machines (on macOS, in most cases)
-  maintainers:
-    - tgagnaux@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: lima
-  visiblename: lima
-  version: 1.0.1
   origversion: null
   status: outdated
   summary: Linux virtual machines (on macOS, in most cases)
@@ -288,7 +288,7 @@
   binname: lima
   visiblename: sysutils/lima
   version: 2.1.1
-  origversion: 2.1.1nb9
+  origversion: 2.1.1nb10
   status: outdated
   summary: Linux virtual machines for running containerd
   maintainers:
@@ -300,7 +300,7 @@
   binname: lima
   visiblename: sysutils/lima
   version: 2.2.1
-  origversion: 2.2.1nb2
+  origversion: 2.2.1nb3
   status: outdated
   summary: Linux virtual machines for running containerd
   maintainers:
@@ -329,9 +329,9 @@
 - repo: t2
   srcname: lima
   visiblename: lima
-  version: 2.3.0
+  version: 2.3.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Linux virtual machines, with a focus on running containers
   maintainers:
     - rene@exactco.de
