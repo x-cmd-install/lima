@@ -31,8 +31,8 @@ Overall score: **8.8 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Vulnerabilities** (0/10) — 35 existing vulnerabilities detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Vulnerabilities** (0/10) — 35 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,655 · **Forks**: 1,047 · **Open issues**: 1,688 · **Contributors**: 258
+- **Stars**: 22,670 · **Forks**: 1,050 · **Open issues**: 1,690 · **Contributors**: 258
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3205 · **Open PRs**: 110 · **Closed issues**: 1228 · **Open issues**: 460 · **Commits**: 7201
+- **Releases**: 107 · **Merged PRs**: 3208 · **Open PRs**: 112 · **Closed issues**: 1228 · **Open issues**: 462 · **Commits**: 7207
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 82 | 48 | 16 | 35 | 75 |
-| last60d | 2026-10-15 | 3 | 178 | 61 | 45 | 53 | 191 |
-| 90d | 2026-09-15 | 5 | 247 | 67 | 73 | 65 | 268 |
-| last180d | 2026-06-17 | 11 | 490 | 75 | 133 | 87 | 535 |
-| 360d | 2025-12-19 | 22 | 825 | 95 | 268 | 133 | 914 |
-| last720d | 2024-12-24 | 45 | 1649 | 106 | 564 | 238 | 3537 |
+| 30d | 2026-11-15 | 1 | 85 | 49 | 15 | 36 | 78 |
+| last60d | 2026-10-16 | 3 | 178 | 63 | 44 | 55 | 194 |
+| 90d | 2026-09-16 | 5 | 246 | 69 | 73 | 67 | 271 |
+| last180d | 2026-06-18 | 11 | 489 | 77 | 133 | 89 | 538 |
+| 360d | 2025-12-20 | 22 | 828 | 97 | 268 | 135 | 917 |
+| last720d | 2024-12-25 | 45 | 1647 | 108 | 562 | 240 | 3536 |
 
 ## Release assets
 
@@ -87,6 +87,17 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc) | 699 B | `other` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/lima). **6** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.3.1` | ✅ latest |
+| Nix unstable | `2.3.0` | ⚠️ outdated |
+| Alpine edge | `2.2.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lima` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +107,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:08:31Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:36:54Z._
