@@ -14,13 +14,13 @@ x install lima
 
 ## Code insight
 
-Total: **78,035** lines of code across **707** files in the top 5 languages.
+Total: **78,087** lines of code across **707** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 64,358 | 6,781 | 8,712 | 500 |
+| Go | 64,410 | 6,781 | 8,718 | 500 |
 | Sh | 6,837 | 1,685 | 985 | 73 |
-| Yaml | 2,333 | 1,235 | 441 | 120 |
+| Yaml | 2,333 | 1,241 | 441 | 120 |
 | Json | 2,013 | 0 | 0 | 5 |
 | Svg | 655 | 2 | 1 | 9 |
 
@@ -31,8 +31,8 @@ Overall score: **8.8 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 - **Vulnerabilities** (0/10) — 35 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,670 · **Forks**: 1,050 · **Open issues**: 1,690 · **Contributors**: 258
+- **Stars**: 22,674 · **Forks**: 1,052 · **Open issues**: 1,690 · **Contributors**: 259
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3208 · **Open PRs**: 112 · **Closed issues**: 1228 · **Open issues**: 462 · **Commits**: 7207
+- **Releases**: 107 · **Merged PRs**: 3210 · **Open PRs**: 112 · **Closed issues**: 1229 · **Open issues**: 461 · **Commits**: 7211
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 85 | 49 | 15 | 36 | 78 |
-| last60d | 2026-10-16 | 3 | 178 | 63 | 44 | 55 | 194 |
-| 90d | 2026-09-16 | 5 | 246 | 69 | 73 | 67 | 271 |
-| last180d | 2026-06-18 | 11 | 489 | 77 | 133 | 89 | 538 |
-| 360d | 2025-12-20 | 22 | 828 | 97 | 268 | 135 | 917 |
-| last720d | 2024-12-25 | 45 | 1647 | 108 | 562 | 240 | 3536 |
+| 30d | 2026-11-16 | 1 | 84 | 48 | 15 | 35 | 80 |
+| last60d | 2026-10-17 | 3 | 177 | 63 | 44 | 54 | 196 |
+| 90d | 2026-09-17 | 5 | 248 | 69 | 73 | 67 | 273 |
+| last180d | 2026-06-19 | 11 | 490 | 77 | 132 | 89 | 540 |
+| 360d | 2025-12-21 | 22 | 830 | 96 | 269 | 134 | 919 |
+| last720d | 2024-12-26 | 45 | 1647 | 108 | 562 | 239 | 3534 |
 
 ## Release assets
 
@@ -87,17 +87,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc) | 699 B | `other` |
 
-## Distribution status
-
-Reported by **29** distros on [repology.org](https://repology.org/project/lima). **6** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.3.1` | ✅ latest |
-| Nix unstable | `2.3.0` | ⚠️ outdated |
-| Alpine edge | `2.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lima` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:36:54Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:53:46Z._
