@@ -14,13 +14,13 @@ x install lima
 
 ## Code insight
 
-Total: **78,268** lines of code across **710** files in the top 5 languages.
+Total: **78,386** lines of code across **710** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 64,410 | 6,781 | 8,718 | 500 |
-| Sh | 7,006 | 1,714 | 1,010 | 74 |
-| Yaml | 2,345 | 1,245 | 444 | 122 |
+| Go | 64,525 | 6,813 | 8,722 | 500 |
+| Sh | 7,009 | 1,718 | 1,011 | 74 |
+| Yaml | 2,345 | 1,246 | 444 | 122 |
 | Json | 2,013 | 0 | 0 | 5 |
 | Svg | 655 | 2 | 1 | 9 |
 
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-- **Vulnerabilities** (0/10) — 35 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 33 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,679 · **Forks**: 1,052 · **Open issues**: 1,691 · **Contributors**: 259
+- **Stars**: 22,687 · **Forks**: 1,053 · **Open issues**: 1,692 · **Contributors**: 260
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3216 · **Open PRs**: 115 · **Closed issues**: 1231 · **Open issues**: 460 · **Commits**: 7223
+- **Releases**: 107 · **Merged PRs**: 3227 · **Open PRs**: 108 · **Closed issues**: 1235 · **Open issues**: 457 · **Commits**: 7247
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 86 | 50 | 15 | 34 | 86 |
-| last60d | 2026-10-18 | 3 | 181 | 66 | 42 | 54 | 202 |
-| 90d | 2026-09-18 | 5 | 250 | 72 | 72 | 66 | 279 |
-| last180d | 2026-06-20 | 10 | 493 | 80 | 132 | 89 | 546 |
-| 360d | 2025-12-22 | 22 | 830 | 99 | 270 | 134 | 925 |
-| last720d | 2024-12-27 | 45 | 1651 | 111 | 564 | 238 | 3536 |
+| 30d | 2026-11-18 | 1 | 93 | 44 | 19 | 30 | 98 |
+| last60d | 2026-10-19 | 3 | 190 | 59 | 46 | 50 | 215 |
+| 90d | 2026-09-19 | 5 | 260 | 65 | 76 | 62 | 292 |
+| last180d | 2026-06-21 | 10 | 504 | 73 | 135 | 86 | 559 |
+| 360d | 2025-12-23 | 22 | 839 | 92 | 274 | 131 | 938 |
+| last720d | 2024-12-28 | 44 | 1662 | 104 | 568 | 235 | 3554 |
 
 ## Release assets
 
@@ -87,6 +87,17 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc) | 699 B | `other` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/lima). **6** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.3.1` | ✅ latest |
+| Nix unstable | `2.3.0` | ⚠️ outdated |
+| Alpine edge | `2.2.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lima` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +107,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:19:24Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:16:53Z._
