@@ -14,11 +14,11 @@ x install lima
 
 ## Code insight
 
-Total: **78,804** lines of code across **710** files in the top 5 languages.
+Total: **78,921** lines of code across **712** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 64,898 | 6,862 | 8,798 | 500 |
+| Go | 65,015 | 6,929 | 8,805 | 502 |
 | Sh | 7,009 | 1,718 | 1,011 | 74 |
 | Yaml | 2,344 | 1,248 | 443 | 122 |
 | Json | 2,013 | 0 | 0 | 5 |
@@ -31,8 +31,8 @@ Overall score: **8.8 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Vulnerabilities** (0/10) — 33 existing vulnerabilities detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Vulnerabilities** (0/10) — 33 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,696 · **Forks**: 1,053 · **Open issues**: 1,695 · **Contributors**: 260
+- **Stars**: 22,699 · **Forks**: 1,057 · **Open issues**: 1,695 · **Contributors**: 260
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3236 · **Open PRs**: 106 · **Closed issues**: 1240 · **Open issues**: 455 · **Commits**: 7267
+- **Releases**: 107 · **Merged PRs**: 3243 · **Open PRs**: 102 · **Closed issues**: 1242 · **Open issues**: 453 · **Commits**: 7282
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 97 | 42 | 19 | 30 | 76 |
-| last60d | 2026-10-22 | 3 | 189 | 58 | 48 | 46 | 195 |
-| 90d | 2026-09-22 | 5 | 265 | 62 | 77 | 61 | 292 |
-| last180d | 2026-06-24 | 10 | 508 | 69 | 136 | 84 | 555 |
-| 360d | 2025-12-26 | 20 | 845 | 90 | 279 | 128 | 947 |
-| last720d | 2024-12-31 | 44 | 1671 | 102 | 573 | 233 | 3574 |
+| 30d | 2026-11-22 | 1 | 99 | 37 | 21 | 28 | 84 |
+| last60d | 2026-10-23 | 3 | 190 | 54 | 48 | 44 | 203 |
+| 90d | 2026-09-23 | 5 | 271 | 56 | 79 | 57 | 300 |
+| last180d | 2026-06-25 | 10 | 514 | 65 | 138 | 82 | 563 |
+| 360d | 2025-12-27 | 20 | 852 | 86 | 280 | 125 | 955 |
+| last720d | 2025-01-01 | 44 | 1675 | 98 | 573 | 231 | 3589 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:33:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:03Z._
