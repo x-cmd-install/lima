@@ -24,16 +24,6 @@ Total: **81,246** lines of code across **725** files in the top 5 languages.
 | Json | 2,013 | 0 | 0 | 5 |
 | Svg | 655 | 2 | 1 | 9 |
 
-## OpenSSF Scorecard
-
-Overall score: **8.8 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-- **Vulnerabilities** (0/10) — 33 existing vulnerabilities detected
-
 ## Source
 
 - **Upstream**: <https://github.com/lima-vm/lima>
@@ -42,50 +32,50 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.3.1` (2026-12-07)
-- **Last commit**: 2026-12-23
+- **Latest**: `v2.3.2` (2026-12-24)
+- **Last commit**: 2026-12-24
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 22,713 · **Forks**: 1,062 · **Open issues**: 1,698 · **Contributors**: 262
+- **Stars**: 22,722 · **Forks**: 1,061 · **Open issues**: 1,699 · **Contributors**: 262
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 3253 · **Open PRs**: 106 · **Closed issues**: 1243 · **Open issues**: 455 · **Commits**: 7321
+- **Releases**: 108 · **Merged PRs**: 3256 · **Open PRs**: 106 · **Closed issues**: 1245 · **Open issues**: 454 · **Commits**: 7323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 97 | 38 | 22 | 28 | 104 |
-| last60d | 2026-10-25 | 3 | 198 | 58 | 48 | 44 | 232 |
-| 90d | 2026-09-25 | 5 | 273 | 60 | 77 | 58 | 329 |
-| last180d | 2026-06-27 | 10 | 522 | 69 | 137 | 84 | 592 |
-| 360d | 2025-12-29 | 20 | 862 | 90 | 281 | 126 | 984 |
-| last720d | 2025-01-03 | 44 | 1684 | 102 | 572 | 233 | 3623 |
+| 30d | 2026-11-25 | 2 | 96 | 38 | 23 | 26 | 105 |
+| last60d | 2026-10-26 | 4 | 197 | 58 | 47 | 44 | 233 |
+| 90d | 2026-09-26 | 6 | 276 | 60 | 78 | 57 | 330 |
+| last180d | 2026-06-28 | 11 | 522 | 69 | 137 | 83 | 593 |
+| 360d | 2025-12-30 | 21 | 864 | 90 | 283 | 125 | 985 |
+| last720d | 2025-01-04 | 45 | 1686 | 102 | 574 | 232 | 3625 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [lima-2.3.1-Darwin-arm64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-arm64.tar.gz) | 50.4 MiB | `native/darwin/arm64` |
-| [lima-2.3.1-Darwin-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-x86_64.tar.gz) | 37.7 MiB | `native/darwin/x64` |
-| [lima-2.3.1-go-mod-vendor.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-go-mod-vendor.tar.gz) | 11.6 MiB | `native/unknown` |
-| [lima-2.3.1-Linux-aarch64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-aarch64.tar.gz) | 33.5 MiB | `native/linux/arm64` |
-| [lima-2.3.1-Linux-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-x86_64.tar.gz) | 37.5 MiB | `native/linux/x64` |
-| [lima-2.3.1-sbom.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-sbom.tar.gz) | 45.3 KiB | `native/unknown` |
-| [lima-2.3.1-Windows-AMD64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip) | 36.5 MiB | `native/win/x64` |
-| [lima-2.3.1-Windows-ARM64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip) | 32.5 MiB | `native/win/arm64` |
-| [lima-additional-guestagents-2.3.1-Darwin-arm64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-arm64.tar.gz) | 40.3 MiB | `native/darwin/arm64` |
-| [lima-additional-guestagents-2.3.1-Darwin-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Darwin-x86_64.tar.gz) | 39.5 MiB | `native/darwin/x64` |
-| [lima-additional-guestagents-2.3.1-Linux-aarch64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-aarch64.tar.gz) | 40.4 MiB | `native/linux/arm64` |
-| [lima-additional-guestagents-2.3.1-Linux-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Linux-x86_64.tar.gz) | 39.5 MiB | `native/linux/x64` |
-| [lima-additional-guestagents-2.3.1-Windows-AMD64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-AMD64.zip) | 39.5 MiB | `native/win/x64` |
-| [lima-additional-guestagents-2.3.1-Windows-ARM64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-additional-guestagents-2.3.1-Windows-ARM64.zip) | 40.4 MiB | `native/win/arm64` |
-| [schema-limayaml.json](https://github.com/lima-vm/lima/releases/download/v2.3.1/schema-limayaml.json) | 38.5 KiB | `other` |
-| [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS) | 1.5 KiB | `other` |
-| [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.1/SHA256SUMS.asc) | 699 B | `other` |
+| [lima-2.3.2-Darwin-arm64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Darwin-arm64.tar.gz) | 50.7 MiB | `native/darwin/arm64` |
+| [lima-2.3.2-Darwin-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Darwin-x86_64.tar.gz) | 37.9 MiB | `native/darwin/x64` |
+| [lima-2.3.2-go-mod-vendor.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-go-mod-vendor.tar.gz) | 12.1 MiB | `native/unknown` |
+| [lima-2.3.2-Linux-aarch64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-aarch64.tar.gz) | 33.5 MiB | `native/linux/arm64` |
+| [lima-2.3.2-Linux-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-x86_64.tar.gz) | 37.5 MiB | `native/linux/x64` |
+| [lima-2.3.2-sbom.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-sbom.tar.gz) | 45.3 KiB | `native/unknown` |
+| [lima-2.3.2-Windows-AMD64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Windows-AMD64.zip) | 36.6 MiB | `native/win/x64` |
+| [lima-2.3.2-Windows-ARM64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Windows-ARM64.zip) | 32.5 MiB | `native/win/arm64` |
+| [lima-additional-guestagents-2.3.2-Darwin-arm64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Darwin-arm64.tar.gz) | 40.4 MiB | `native/darwin/arm64` |
+| [lima-additional-guestagents-2.3.2-Darwin-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Darwin-x86_64.tar.gz) | 39.5 MiB | `native/darwin/x64` |
+| [lima-additional-guestagents-2.3.2-Linux-aarch64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Linux-aarch64.tar.gz) | 40.5 MiB | `native/linux/arm64` |
+| [lima-additional-guestagents-2.3.2-Linux-x86_64.tar.gz](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Linux-x86_64.tar.gz) | 39.6 MiB | `native/linux/x64` |
+| [lima-additional-guestagents-2.3.2-Windows-AMD64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Windows-AMD64.zip) | 39.6 MiB | `native/win/x64` |
+| [lima-additional-guestagents-2.3.2-Windows-ARM64.zip](https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Windows-ARM64.zip) | 40.5 MiB | `native/win/arm64` |
+| [schema-limayaml.json](https://github.com/lima-vm/lima/releases/download/v2.3.2/schema-limayaml.json) | 38.5 KiB | `other` |
+| [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.2/SHA256SUMS) | 1.5 KiB | `other` |
+| [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.2/SHA256SUMS.asc) | 699 B | `other` |
 
 ## Improve this data
 
@@ -96,4 +86,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:09:10Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:35Z._
