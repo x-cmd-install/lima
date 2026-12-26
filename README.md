@@ -38,22 +38,22 @@ Total: **81,246** lines of code across **725** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 22,722 · **Forks**: 1,061 · **Open issues**: 1,699 · **Contributors**: 262
+- **Stars**: 22,727 · **Forks**: 1,061 · **Open issues**: 1,699 · **Contributors**: 262
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 3256 · **Open PRs**: 106 · **Closed issues**: 1245 · **Open issues**: 454 · **Commits**: 7323
+- **Releases**: 108 · **Merged PRs**: 3256 · **Open PRs**: 105 · **Closed issues**: 1245 · **Open issues**: 454 · **Commits**: 7323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 96 | 38 | 23 | 26 | 105 |
-| last60d | 2026-10-26 | 4 | 197 | 58 | 47 | 44 | 233 |
-| 90d | 2026-09-26 | 6 | 276 | 60 | 78 | 57 | 330 |
-| last180d | 2026-06-28 | 11 | 522 | 69 | 137 | 83 | 593 |
-| 360d | 2025-12-30 | 21 | 864 | 90 | 283 | 125 | 985 |
-| last720d | 2025-01-04 | 45 | 1686 | 102 | 574 | 232 | 3625 |
+| 30d | 2026-11-26 | 2 | 88 | 36 | 18 | 21 | 105 |
+| last60d | 2026-10-27 | 4 | 192 | 57 | 46 | 44 | 233 |
+| 90d | 2026-09-27 | 6 | 276 | 59 | 78 | 57 | 330 |
+| last180d | 2026-06-29 | 11 | 517 | 68 | 135 | 83 | 593 |
+| 360d | 2025-12-31 | 21 | 864 | 89 | 283 | 125 | 985 |
+| last720d | 2025-01-05 | 45 | 1682 | 101 | 574 | 232 | 3625 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lima lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:35Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:49:46Z._
