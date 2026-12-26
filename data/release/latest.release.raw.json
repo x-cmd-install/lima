@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 53190364,
       "digest": "sha256:40fcf4757d218735382c25ac69b82eb6cff87e85f55eb476352372080d92cf51",
-      "download_count": 1634,
+      "download_count": 4537,
       "created_at": "2026-12-24T12:32:06Z",
       "updated_at": "2026-12-24T12:32:24Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Darwin-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 39772557,
       "digest": "sha256:ee8fdd7001c04ae27056b212cef451a5453fa9533858a2d74773dc8a179f9f6f",
-      "download_count": 272,
+      "download_count": 671,
       "created_at": "2026-12-24T12:32:06Z",
       "updated_at": "2026-12-24T12:32:11Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Darwin-x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12690948,
       "digest": "sha256:d2a53fca75b3dc304ebe05055c2d312e2761ea2b12f2bd03dee8426c5194b9a5",
-      "download_count": 6,
+      "download_count": 20,
       "created_at": "2026-12-24T12:32:15Z",
       "updated_at": "2026-12-24T12:32:16Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-go-mod-vendor.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 35165617,
       "digest": "sha256:18cd5294b3433342c7063e953c3480f1cfbad1d623da190e4a6efacf8e8acac0",
-      "download_count": 25,
+      "download_count": 67,
       "created_at": "2026-12-24T12:32:06Z",
       "updated_at": "2026-12-24T12:32:20Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-aarch64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 39329070,
       "digest": "sha256:3abeb717581deae347d8ef0ae3e27483ece12b21416000774f6865008dafe399",
-      "download_count": 920,
+      "download_count": 2373,
       "created_at": "2026-12-24T12:32:06Z",
       "updated_at": "2026-12-24T12:32:18Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 46374,
       "digest": "sha256:3c0492fec61648d5a75122b1d721ad44d627c0e5d74c38d3b2a38cc804dddd4b",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-24T12:32:17Z",
       "updated_at": "2026-12-24T12:32:17Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-sbom.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 38334449,
       "digest": "sha256:8147b66dbfabe38bf05f2560eb5dcd7e842a5a2452949b593ab5cfdd1c030584",
-      "download_count": 19,
+      "download_count": 69,
       "created_at": "2026-12-24T12:32:06Z",
       "updated_at": "2026-12-24T12:32:20Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Windows-AMD64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 34094938,
       "digest": "sha256:ae7cd8efcabce7dcc51721792d7bd7f5cb4c90597cb65cb9e0fb14f200ac22c9",
-      "download_count": 11,
+      "download_count": 28,
       "created_at": "2026-12-24T12:32:12Z",
       "updated_at": "2026-12-24T12:32:15Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Windows-ARM64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 42314736,
       "digest": "sha256:442be8974dfefc48907b484e7ff315837946ef5a9d9377f9f89ee723c46a1add",
-      "download_count": 29,
+      "download_count": 68,
       "created_at": "2026-12-24T12:32:17Z",
       "updated_at": "2026-12-24T12:32:22Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Darwin-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 41383374,
       "digest": "sha256:79b1fcf3991483244df1b04276f2e69c541af6ed4086a3aead6884715fe7374f",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-12-24T12:32:19Z",
       "updated_at": "2026-12-24T12:32:36Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Darwin-x86_64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 42415666,
       "digest": "sha256:4a3a4f34767de18f552a8c52df48757b902df5d5ec3c89f40e0c065f99fa675c",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-24T12:32:20Z",
       "updated_at": "2026-12-24T12:32:22Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Linux-aarch64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 41476005,
       "digest": "sha256:276631067c7e9dddc755596fb1453a1276a0f16eead1f37fcab990dcef782f95",
-      "download_count": 10,
+      "download_count": 21,
       "created_at": "2026-12-24T12:32:20Z",
       "updated_at": "2026-12-24T12:32:22Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Linux-x86_64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 41476203,
       "digest": "sha256:95a3c9b5d6bf935cca5e47ec12d62fda6871565f5fe458e3548a512f560f1d6e",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-24T12:32:22Z",
       "updated_at": "2026-12-24T12:32:26Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Windows-AMD64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 42415875,
       "digest": "sha256:5d9e0ea7941dc3e22e788803a77d508d08c40dd15e4c95963b58f7191516a9c6",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-24T12:32:23Z",
       "updated_at": "2026-12-24T12:32:26Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-additional-guestagents-2.3.2-Windows-ARM64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 39472,
       "digest": "sha256:1ceb6cbb2026e0fdcf8f997ca2c0ab6dbb2e6ff8af2b9ea9433d9f54c329e307",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-24T12:32:23Z",
       "updated_at": "2026-12-24T12:32:23Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/schema-limayaml.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1485,
       "digest": "sha256:89052ef506b906e3b5ec74d03a7edec7b0f66cedba180ffe7145292a55b3bbbb",
-      "download_count": 972,
+      "download_count": 2325,
       "created_at": "2026-12-24T12:32:06Z",
       "updated_at": "2026-12-24T12:32:06Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/SHA256SUMS"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 699,
       "digest": "sha256:dc6f65322811a8272321286158d6fc760b15571285909a5cb926f513cab6ad29",
-      "download_count": 15,
+      "download_count": 46,
       "created_at": "2026-12-24T12:53:17Z",
       "updated_at": "2026-12-24T12:53:18Z",
       "browser_download_url": "https://github.com/lima-vm/lima/releases/download/v2.3.2/SHA256SUMS.asc"
