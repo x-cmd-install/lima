@@ -1,12 +1,15 @@
-- repo: scoop
-  subrepo: main
-  binname: lima
-  visiblename: lima
+- repo: vaur
+  srcname: lima-bin
+  binname: lima-bin
+  visiblename: lima-bin
   version: 2.3.1
-  origversion: null
-  status: newest
+  origversion: 2.3.1-2
+  status: outdated
+  summary: Linux virtual machines, typically on macOS, for running containerd.
+  maintainers:
+    - seniordevops@aur
   licenses:
-    - Apache-2.0
+    - MIT
 - repo: spack
   srcname: lima
   visiblename: lima
@@ -17,69 +20,6 @@
     - trws@spack
   licenses:
     - Apache-2.0
-- repo: nix_unstable
-  srcname: lima
-  visiblename: lima
-  version: 2.3.0
-  origversion: null
-  status: outdated
-  summary: Linux virtual machines with automatic file sharing and port forwarding
-  maintainers:
-    - vo@anhduy.io
-  licenses:
-    - Apache-2.0
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: lima
-  binnames:
-    - lima
-    - lima-debuginfo
-    - lima-debugsource
-  visiblename: lima
-  version: 2.2.1
-  origversion: 2.2.1-1.2
-  status: outdated
-  summary: Linux virtual machines, with a focus on running containers
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: pkgsrc_current
-  srcname: sysutils/lima
-  binname: lima
-  visiblename: sysutils/lima
-  version: 2.2.1
-  origversion: 2.2.1nb3
-  status: outdated
-  summary: Linux virtual machines for running containerd
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - sysutils
-- repo: pkgsrc_2026_2
-  srcname: sysutils/lima
-  binname: lima
-  visiblename: sysutils/lima
-  version: 2.1.1
-  origversion: 2.1.1nb3
-  status: outdated
-  summary: Linux virtual machines for running containerd
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - sysutils
-- repo: pkgsrc_2026_3
-  srcname: sysutils/lima
-  binname: lima
-  visiblename: sysutils/lima
-  version: 2.1.1
-  origversion: 2.1.1nb10
-  status: outdated
-  summary: Linux virtual machines for running containerd
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - sysutils
 - repo: alpine_edge
   subrepo: testing
   srcname: lima
@@ -180,7 +120,7 @@
   visiblename: lima
   version: 2.3.1
   origversion: 2.3.1-1
-  status: newest
+  status: outdated
   summary: Linux virtual machines, typically on macOS, for running containerd.
   maintainers:
     - seniordevops@aur
@@ -192,7 +132,7 @@
   visiblename: lima-bin
   version: 2.3.1
   origversion: 2.3.1-2
-  status: newest
+  status: outdated
   summary: Linux virtual machines, typically on macOS, for running containerd.
   maintainers:
     - seniordevops@aur
@@ -201,7 +141,7 @@
 - repo: homebrew
   srcname: lima
   visiblename: lima
-  version: 2.3.1
+  version: 2.3.2
   origversion: null
   status: newest
   summary: Linux virtual machines
@@ -216,7 +156,7 @@
   srcname: sysutils/lima
   binname: lima
   visiblename: lima
-  version: 2.3.1
+  version: 2.3.2
   origversion: null
   status: newest
   summary: Linux virtual machines
@@ -326,12 +266,84 @@
     - vo@anhduy.io
   licenses:
     - Apache-2.0
+- repo: nix_unstable
+  srcname: lima
+  visiblename: lima
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: Linux virtual machines with automatic file sharing and port forwarding
+  maintainers:
+    - vo@anhduy.io
+  licenses:
+    - Apache-2.0
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: lima
+  binnames:
+    - lima
+    - lima-debuginfo
+    - lima-debugsource
+  visiblename: lima
+  version: 2.2.1
+  origversion: 2.2.1-1.2
+  status: outdated
+  summary: Linux virtual machines, with a focus on running containers
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: pkgsrc_2026_2
+  srcname: sysutils/lima
+  binname: lima
+  visiblename: sysutils/lima
+  version: 2.1.1
+  origversion: 2.1.1nb3
+  status: outdated
+  summary: Linux virtual machines for running containerd
+  maintainers:
+    - leot@netbsd.org
+  categories:
+    - sysutils
+- repo: pkgsrc_2026_3
+  srcname: sysutils/lima
+  binname: lima
+  visiblename: sysutils/lima
+  version: 2.1.1
+  origversion: 2.1.1nb10
+  status: outdated
+  summary: Linux virtual machines for running containerd
+  maintainers:
+    - leot@netbsd.org
+  categories:
+    - sysutils
+- repo: pkgsrc_current
+  srcname: sysutils/lima
+  binname: lima
+  visiblename: sysutils/lima
+  version: 2.2.1
+  origversion: 2.2.1nb3
+  status: outdated
+  summary: Linux virtual machines for running containerd
+  maintainers:
+    - leot@netbsd.org
+  categories:
+    - sysutils
+- repo: scoop
+  subrepo: main
+  binname: lima
+  visiblename: lima
+  version: 2.3.2
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: t2
   srcname: lima
   visiblename: lima
   version: 2.3.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Linux virtual machines, with a focus on running containers
   maintainers:
     - rene@exactco.de
@@ -339,3 +351,15 @@
     - APL
   categories:
     - extra/tool
+- repo: vaur
+  srcname: lima
+  binname: lima
+  visiblename: lima
+  version: 2.3.1
+  origversion: 2.3.1-1
+  status: outdated
+  summary: Linux virtual machines, typically on macOS, for running containerd.
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - Apache
