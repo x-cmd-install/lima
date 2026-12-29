@@ -31,8 +31,8 @@ x install lima
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 - **Vulnerabilities** (0/10) — 33 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install lima
 ## 发布
 
 - **最新版本**: `v2.3.2` (2026-12-24)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 22,752 · **Fork**: 1,064 · **开放 issue**: 1,702 · **贡献者**: 262
+- **Star**: 22,766 · **Fork**: 1,065 · **开放 issue**: 1,704 · **贡献者**: 262
 
 ## 累计统计
 
-- **发布数**: 108 · **已合并 PR**: 3257 · **开放 PR**: 108 · **已关闭 issue**: 1245 · **开放 issue**: 457 · **提交数**: 7325
+- **发布数**: 108 · **已合并 PR**: 3258 · **开放 PR**: 109 · **已关闭 issue**: 1245 · **开放 issue**: 459 · **提交数**: 7327
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 81 | 39 | 18 | 21 | 82 |
-| last60d | 2026-10-29 | 4 | 187 | 59 | 46 | 46 | 210 |
-| 90d | 2026-09-29 | 6 | 276 | 62 | 78 | 60 | 315 |
-| last180d | 2026-07-01 | 11 | 513 | 71 | 133 | 86 | 574 |
-| 360d | 2026-01-02 | 21 | 864 | 92 | 282 | 128 | 974 |
-| last720d | 2025-01-07 | 45 | 1679 | 104 | 572 | 235 | 3617 |
+| 30d | 2026-11-29 | 2 | 82 | 40 | 18 | 22 | 83 |
+| last60d | 2026-10-30 | 4 | 184 | 60 | 45 | 47 | 211 |
+| 90d | 2026-09-30 | 6 | 276 | 63 | 75 | 62 | 316 |
+| last180d | 2026-07-02 | 11 | 513 | 72 | 133 | 88 | 575 |
+| 360d | 2026-01-03 | 21 | 865 | 93 | 282 | 130 | 975 |
+| last720d | 2025-01-08 | 45 | 1676 | 105 | 572 | 237 | 3613 |
 
 ## Release 资产
 
@@ -87,17 +87,6 @@ x install lima
 | [SHA256SUMS](https://github.com/lima-vm/lima/releases/download/v2.3.2/SHA256SUMS) | 1.5 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/lima-vm/lima/releases/download/v2.3.2/SHA256SUMS.asc) | 699 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lima) 上共有 **31** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.3.2` | ✅ latest |
-| Nix unstable | `2.3.0` | ⚠️ outdated |
-| Alpine edge | `2.2.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.2.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 lima 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lima` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +96,4 @@ lima 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:19:48Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:09:48Z._
